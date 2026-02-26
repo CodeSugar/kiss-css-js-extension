@@ -18,7 +18,7 @@ jobs:
         run: echo "short=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Zip extension
-        run: zip -r kiss-js-injector.zip manifest.json popup.html popup.js content.js
+        run: zip -r kiss-js-injector.zip manifest.json popup.html popup.js background.js
 
       - name: Create release
         uses: softprops/action-gh-release@v2

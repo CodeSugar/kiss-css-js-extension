@@ -25,5 +25,5 @@ Or download the latest zip from [Releases](../../releases), unzip it, and load i
 manifest.json  - Extension manifest (V3)
 popup.html     - Popup UI
 popup.js       - Save/load JS per domain
-content.js     - Injects saved JS into pages
+background.js  - Injects saved JS into pages via service worker
 ```
