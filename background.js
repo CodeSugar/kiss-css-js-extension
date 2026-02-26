@@ -14,7 +14,12 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
       chrome.scripting.executeScript({
         target: { tabId },
         world: "MAIN",
-        func: (js) => { eval(js); },
+        func: (js) => {
+          const s = document.createElement("script");
+          s.textContent = js;
+          document.documentElement.appendChild(s);
+          s.remove();
+        },
         args: [code],
       });
     }
